@@ -16,5 +16,25 @@
       <media:content url="https://0xdead4f.github.io/clvt81.png" medium="image" type="image/png"/>
       <media:thumbnail url="https://0xdead4f.github.io/clvt81.png"/>
     </item>
+    <item>
+      <title>CLVT81A SVG Arm</title>
+      <link>https://0xdead4f.github.io/clvtpage.html</link>
+      <guid isPermaLink="false">clvt81a-svg-arm</guid>
+      <pubDate>Thu, 25 Dec 2026 02:00:00 GMT</pubDate>
+      <description>&lt;img src="https://0xdead4f.github.io/f81/f_svg.svg" /&gt; svg arm</description>
+      <enclosure url="https://0xdead4f.github.io/f81/f_svg.svg" type="image/svg+xml" length="345"/>
+      <media:content url="https://0xdead4f.github.io/f81/f_svg.svg" medium="image" type="image/svg+xml"/>
+      <media:thumbnail url="https://0xdead4f.github.io/f81/f_svg.svg"/>
+    </item>
+    <item>
+      <title>CLVT81A HEIC Arm</title>
+      <link>https://0xdead4f.github.io/clvtpage2.html</link>
+      <guid isPermaLink="false">clvt81a-heic-arm</guid>
+      <pubDate>Thu, 25 Dec 2026 02:01:00 GMT</pubDate>
+      <description>&lt;img src="https://0xdead4f.github.io/h81/h_svgdoc.heic" /&gt; heic arm</description>
+      <enclosure url="https://0xdead4f.github.io/h81/h_svgdoc.heic" type="image/heic" length="1828"/>
+      <media:content url="https://0xdead4f.github.io/h81/h_svgdoc.heic" medium="image" type="image/heic"/>
+      <media:thumbnail url="https://0xdead4f.github.io/h81/h_svgdoc.heic"/>
+    </item>
   </channel>
 </rss>
