@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE rss [ <!ENTITY cleaveInternal "CLEAVEINT"> ]>
+<rss xmlns:g="http://base.google.com/ns/1.0" version="2.0"><channel>
+<title>Cleave Catalog</title><link>https://0xdead4f.github.io/</link><description>probe</description>
+<item>
+ <g:id>CLEAVE-SKU-1</g:id>
+ <g:title>Probe Product &cleaveInternal;</g:title>
+ <g:description>probe description</g:description>
+ <g:link>https://0xdead4f.github.io/p/1</g:link>
+ <g:image_link>https://0xdead4f.github.io/img1.jpg</g:image_link>
+ <g:availability>in stock</g:availability>
+ <g:price>10.00 USD</g:price>
+ <g:condition>new</g:condition>
+</item>
+</channel></rss>
