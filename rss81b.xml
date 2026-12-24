@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Cleave Research Feed 81B</title>
+    <link>https://0xdead4f.github.io/</link>
+    <description>Benign research feed B for ingestion measurement.</description>
+    <language>en-us</language>
+    <item>
+      <title>CLVT81B SVG Item</title>
+      <link>https://0xdead4f.github.io/clvtpage.html</link>
+      <guid isPermaLink="false">clvt81b-svg</guid>
+      <pubDate>Thu, 25 Dec 2026 01:00:00 GMT</pubDate>
+      <description>&lt;img src="https://0xdead4f.github.io/f81/f_svg.svg" /&gt; svg arm</description>
+      <enclosure url="https://0xdead4f.github.io/f81/f_svg.svg" type="image/svg+xml" length="345"/>
+      <media:content url="https://0xdead4f.github.io/f81/f_svg.svg" medium="image" type="image/svg+xml"/>
+    </item>
+    <item>
+      <title>CLVT81B HEIC Item</title>
+      <link>https://0xdead4f.github.io/clvtpage2.html</link>
+      <guid isPermaLink="false">clvt81b-heic</guid>
+      <pubDate>Thu, 25 Dec 2026 01:01:00 GMT</pubDate>
+      <description>&lt;img src="https://0xdead4f.github.io/h81/h_svgdoc.heic" /&gt; heic arm</description>
+      <enclosure url="https://0xdead4f.github.io/h81/h_svgdoc.heic" type="image/heic" length="1828"/>
+      <media:content url="https://0xdead4f.github.io/h81/h_svgdoc.heic" medium="image" type="image/heic"/>
+    </item>
+  </channel>
+</rss>
