@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Cleave Research Feed 91</title>
+    <link>https://0xdead4f.github.io/</link>
+    <description>Benign research feed for ingestion measurement, run 91.</description>
+    <language>en-us</language>
+    <lastBuildDate>Wed, 24 Dec 2026 12:30:00 GMT</lastBuildDate>
+    <item>
+      <title>CLVT91 CTRL png</title>
+      <link>https://0xdead4f.github.io/clvtpage.html</link>
+      <guid isPermaLink="false">clvt91-ctrl-png</guid>
+      <pubDate>Wed, 24 Dec 2026 12:00:00 GMT</pubDate>
+      <description>&lt;img src="https://0xdead4f.github.io/clvt81.png" /&gt; control</description>
+      <content:encoded>&lt;img src="https://0xdead4f.github.io/clvt81.png" /&gt;</content:encoded>
+      <enclosure url="https://0xdead4f.github.io/clvt81.png" type="image/png" length="6914"/>
+      <media:content url="https://0xdead4f.github.io/clvt81.png" medium="image" type="image/png"/>
+      <media:thumbnail url="https://0xdead4f.github.io/clvt81.png"/>
+    </item>
+    <item>
+      <title>CLVT91 ARM svg</title>
+      <link>https://0xdead4f.github.io/clvtpage.html</link>
+      <guid isPermaLink="false">clvt91-arm-svg</guid>
+      <pubDate>Wed, 24 Dec 2026 12:05:00 GMT</pubDate>
+      <description>&lt;img src="https://0xdead4f.github.io/f91/c91_svg.svg" /&gt; svg arm</description>
+      <content:encoded>&lt;img src="https://0xdead4f.github.io/f91/c91_svg.svg" /&gt;</content:encoded>
+      <enclosure url="https://0xdead4f.github.io/f91/c91_svg.svg" type="image/svg+xml" length="345"/>
+      <media:content url="https://0xdead4f.github.io/f91/c91_svg.svg" medium="image" type="image/svg+xml"/>
+      <media:thumbnail url="https://0xdead4f.github.io/f91/c91_svg.svg"/>
+    </item>
+    <item>
+      <title>CLVT91 ARM svgaspng</title>
+      <link>https://0xdead4f.github.io/clvtpage2.html</link>
+      <guid isPermaLink="false">clvt91-arm-svgaspng</guid>
+      <pubDate>Wed, 24 Dec 2026 12:10:00 GMT</pubDate>
+      <description>&lt;img src="https://0xdead4f.github.io/f91/c91_svgaspng.png" /&gt; svg bytes at png path</description>
+      <content:encoded>&lt;img src="https://0xdead4f.github.io/f91/c91_svgaspng.png" /&gt;</content:encoded>
+      <enclosure url="https://0xdead4f.github.io/f91/c91_svgaspng.png" type="image/png" length="345"/>
+      <media:content url="https://0xdead4f.github.io/f91/c91_svgaspng.png" medium="image" type="image/png"/>
+      <media:thumbnail url="https://0xdead4f.github.io/f91/c91_svgaspng.png"/>
+    </item>
+    <item>
+      <title>CLVT91 ARM heic</title>
+      <link>https://0xdead4f.github.io/clvtpage2.html</link>
+      <guid isPermaLink="false">clvt91-arm-heic</guid>
+      <pubDate>Wed, 24 Dec 2026 12:15:00 GMT</pubDate>
+      <description>&lt;img src="https://0xdead4f.github.io/f91/c91.heic" /&gt; heic arm</description>
+      <content:encoded>&lt;img src="https://0xdead4f.github.io/f91/c91.heic" /&gt;</content:encoded>
+      <enclosure url="https://0xdead4f.github.io/f91/c91.heic" type="image/heic" length="1828"/>
+      <media:content url="https://0xdead4f.github.io/f91/c91.heic" medium="image" type="image/heic"/>
+      <media:thumbnail url="https://0xdead4f.github.io/f91/c91.heic"/>
+    </item>
+  </channel>
+</rss>
