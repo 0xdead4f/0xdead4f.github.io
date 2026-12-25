@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Cleave Research Feed 96B</title>
+    <link>https://0xdead4f.github.io/</link>
+    <description>Benign research feed 96.</description>
+    <language>en-us</language>
+    <lastBuildDate>Wed, 24 Dec 2026 15:00:00 GMT</lastBuildDate>
+    <item>
+      <title>CLVT96B CTRL png</title>
+      <link>https://0xdead4f.github.io/clvtpage.html</link>
+      <guid isPermaLink="false">clvt96b-only</guid>
+      <pubDate>Wed, 24 Dec 2026 14:30:00 GMT</pubDate>
+      <description>&lt;img src="https://0xdead4f.github.io/f91/ctrl96.png" /&gt; CTRL png</description>
+      <content:encoded>&lt;img src="https://0xdead4f.github.io/f91/ctrl96.png" /&gt;</content:encoded>
+      <enclosure url="https://0xdead4f.github.io/f91/ctrl96.png" type="image/png" length="673"/>
+      <media:content url="https://0xdead4f.github.io/f91/ctrl96.png" medium="image" type="image/png"/>
+      <media:thumbnail url="https://0xdead4f.github.io/f91/ctrl96.png"/>
+    </item>
+  </channel>
+</rss>
