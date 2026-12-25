@@ -1,8 +1,13 @@
 <!doctype html><html><head><meta charset="utf-8"><title>Cleave research page</title></head>
 <body>
 <h3>cross-site account_switch test</h3>
-<p>Origin: <script>document.write(location.origin)</script></p>
-<img src="https://www.pinterest.com/secure/account_switch/?switch_account=221239537854107293"
-     width="1" height="1" onerror="document.getElementById('s').textContent='request fired'">
-<div id="s">pending</div>
+<div id="s">idle</div>
+<button id="b">go</button>
+<script>
+document.getElementById('b').onclick=function(){
+  var w=window.open('https://www.pinterest.com/secure/account_switch/?switch_account=221239537854107293','_blank');
+  document.getElementById('s').textContent='popup opened';
+  setTimeout(function(){ try{w.close();}catch(e){} document.getElementById('s').textContent='popup closed'; },2500);
+};
+</script>
 </body></html>
