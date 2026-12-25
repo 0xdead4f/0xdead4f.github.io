@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Cleave Research Feed 92</title>
+    <link>https://0xdead4f.github.io/</link>
+    <description>Benign research feed 92.</description>
+    <language>en-us</language>
+    <lastBuildDate>Wed, 24 Dec 2026 14:00:00 GMT</lastBuildDate>
+    <item>
+      <title>CLVT92 ARM svg</title>
+      <link>https://0xdead4f.github.io/clvtpage.html</link>
+      <guid isPermaLink="false">clvt92-arm</guid>
+      <pubDate>Wed, 24 Dec 2026 13:30:00 GMT</pubDate>
+      <description>&lt;img src="https://0xdead4f.github.io/f91/c91_svg.svg" /&gt; arm</description>
+      <content:encoded>&lt;img src="https://0xdead4f.github.io/f91/c91_svg.svg" /&gt;</content:encoded>
+      <enclosure url="https://0xdead4f.github.io/f91/c91_svg.svg" type="image/svg+xml" length="345"/>
+      <media:content url="https://0xdead4f.github.io/f91/c91_svg.svg" medium="image" type="image/svg+xml"/>
+      <media:thumbnail url="https://0xdead4f.github.io/f91/c91_svg.svg"/>
+    </item>
+    <item>
+      <title>CLVT92 CTRL png</title>
+      <link>https://0xdead4f.github.io/clvtpage2.html</link>
+      <guid isPermaLink="false">clvt92-ctrl</guid>
+      <pubDate>Wed, 24 Dec 2026 13:00:00 GMT</pubDate>
+      <description>&lt;img src="https://0xdead4f.github.io/f91/ctrl92.png" /&gt; control</description>
+      <content:encoded>&lt;img src="https://0xdead4f.github.io/f91/ctrl92.png" /&gt;</content:encoded>
+      <enclosure url="https://0xdead4f.github.io/f91/ctrl92.png" type="image/png" length="673"/>
+      <media:content url="https://0xdead4f.github.io/f91/ctrl92.png" medium="image" type="image/png"/>
+      <media:thumbnail url="https://0xdead4f.github.io/f91/ctrl92.png"/>
+    </item>
+  </channel>
+</rss>
