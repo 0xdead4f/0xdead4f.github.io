@@ -1,4 +1,4 @@
 id,title,description,link,image_link,price,availability,condition,brand,google_product_category,item_group_id
-CLV-001,Field Notebook A5,"Dot-grid A5 lab notebook, 160 pages, soft cover.",https://0xdead4f.github.io/shop/clv-001.html,https://0xdead4f.github.io/clvt81.png,12.00 USD,in stock,new,Cleave Research Supply,Office Supplies,CLV-NB
-CLV-002,Enamel Lab Mug,"350ml enamel mug with a printed lab rule.",https://0xdead4f.github.io/shop/clv-002.html,https://0xdead4f.github.io/clvt81.png,16.00 USD,in stock,new,Cleave Research Supply,Home & Garden,CLV-MG
-CLV-003,Canvas Tote Bag,"Heavy canvas tote, 38x42cm, printed.",https://0xdead4f.github.io/shop/clv-003.html,https://0xdead4f.github.io/clvt81.png,22.00 USD,in stock,new,Cleave Research Supply,Apparel & Accessories,CLV-TB
+QLS-001,Field Notebook A5,"Dot-grid A5 lab notebook, 160 pages, soft cover.",https://quarry-lab-supply.vercel.app/shop/qls-001.html,https://quarry-lab-supply.vercel.app/img.png,12.00 USD,in stock,new,Quarry Lab Supply,Office Supplies,QLS-NB
+QLS-002,Enamel Lab Mug,"350ml enamel mug with a printed lab rule.",https://quarry-lab-supply.vercel.app/shop/qls-002.html,https://quarry-lab-supply.vercel.app/img.png,16.00 USD,in stock,new,Quarry Lab Supply,Home & Garden,QLS-MG
+QLS-003,Canvas Tote Bag,"Heavy canvas tote, 38x42cm, printed.",https://quarry-lab-supply.vercel.app/shop/qls-003.html,https://quarry-lab-supply.vercel.app/img.png,22.00 USD,in stock,new,Quarry Lab Supply,Apparel & Accessories,QLS-TB
