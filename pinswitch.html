@@ -4,8 +4,9 @@
 <div id="s">idle</div>
 <button id="b">go</button>
 <script>
+var TARGET='281264076637779143';
 document.getElementById('b').onclick=function(){
-  var w=window.open('https://www.pinterest.com/secure/account_switch/?switch_account=221239537854107293','_blank');
+  var w=window.open('https://www.pinterest.com/secure/account_switch/?switch_account='+TARGET,'_blank');
   document.getElementById('s').textContent='popup opened';
   setTimeout(function(){ try{w.close();}catch(e){} document.getElementById('s').textContent='popup closed'; },2500);
 };
