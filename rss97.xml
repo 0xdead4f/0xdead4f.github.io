@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Cleave Research Feed 97</title>
+    <link>https://0xdead4f.github.io/</link>
+    <description>Benign research feed 97.</description>
+    <language>en-us</language>
+    <lastBuildDate>Wed, 24 Dec 2026 15:00:00 GMT</lastBuildDate>
+    <item>
+      <title>CLVT97 ARM svg</title>
+      <link>https://0xdead4f.github.io/clvtpage.html</link>
+      <guid isPermaLink="false">clvt97-only</guid>
+      <pubDate>Wed, 24 Dec 2026 14:30:00 GMT</pubDate>
+      <description>&lt;img src="https://0xdead4f.github.io/f91/c91_svg.svg" /&gt; ARM svg</description>
+      <content:encoded>&lt;img src="https://0xdead4f.github.io/f91/c91_svg.svg" /&gt;</content:encoded>
+      <enclosure url="https://0xdead4f.github.io/f91/c91_svg.svg" type="image/svg+xml" length="345"/>
+      <media:content url="https://0xdead4f.github.io/f91/c91_svg.svg" medium="image" type="image/svg+xml"/>
+      <media:thumbnail url="https://0xdead4f.github.io/f91/c91_svg.svg"/>
+    </item>
+  </channel>
+</rss>
