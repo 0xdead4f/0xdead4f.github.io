@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Cleave Research Feed 95</title>
+    <link>https://0xdead4f.github.io/</link>
+    <description>Benign research feed 95, two known-good items.</description>
+    <language>en-us</language>
+    <lastBuildDate>Wed, 24 Dec 2026 14:00:00 GMT</lastBuildDate>
+    <item>
+      <title>CLVT95 CTRL A</title>
+      <link>https://0xdead4f.github.io/clvtpage.html</link>
+      <guid isPermaLink="false">clvt95-ctrl-a</guid>
+      <pubDate>Wed, 24 Dec 2026 13:30:00 GMT</pubDate>
+      <description>&lt;img src="https://0xdead4f.github.io/f91/ctrl95a.png" /&gt; control a</description>
+      <content:encoded>&lt;img src="https://0xdead4f.github.io/f91/ctrl95a.png" /&gt;</content:encoded>
+      <enclosure url="https://0xdead4f.github.io/f91/ctrl95a.png" type="image/png" length="673"/>
+      <media:content url="https://0xdead4f.github.io/f91/ctrl95a.png" medium="image" type="image/png"/>
+      <media:thumbnail url="https://0xdead4f.github.io/f91/ctrl95a.png"/>
+    </item>
+    <item>
+      <title>CLVT95 CTRL B</title>
+      <link>https://0xdead4f.github.io/clvtpage2.html</link>
+      <guid isPermaLink="false">clvt95-ctrl-b</guid>
+      <pubDate>Wed, 24 Dec 2026 13:00:00 GMT</pubDate>
+      <description>&lt;img src="https://0xdead4f.github.io/f91/ctrl95b.png" /&gt; control b</description>
+      <content:encoded>&lt;img src="https://0xdead4f.github.io/f91/ctrl95b.png" /&gt;</content:encoded>
+      <enclosure url="https://0xdead4f.github.io/f91/ctrl95b.png" type="image/png" length="673"/>
+      <media:content url="https://0xdead4f.github.io/f91/ctrl95b.png" medium="image" type="image/png"/>
+      <media:thumbnail url="https://0xdead4f.github.io/f91/ctrl95b.png"/>
+    </item>
+  </channel>
+</rss>
