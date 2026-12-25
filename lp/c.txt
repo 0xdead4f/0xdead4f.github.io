@@ -1,0 +1,3 @@
+‰PNG
+
+{"internal":"LENS-SNIFF-GAMMA"}
